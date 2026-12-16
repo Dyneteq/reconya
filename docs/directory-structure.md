@@ -47,7 +47,6 @@ reconya/
 ├── Makefile                         # make start/start-dev/stop/status/logs/build/release/help
 ├── install.sh                       # curl-pipe installer for pre-built binaries
 ├── VERSION                          # Plain-text version, injected via -ldflags at build time
-├── index.html / CNAME               # GitHub Pages marketing landing page (reconya.com), not the app
 └── screenshots/                     # README assets
 ```
 
