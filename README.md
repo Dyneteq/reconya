@@ -113,6 +113,8 @@ Edit `backend/.env` to customize:
 ```bash
 LOGIN_USERNAME=admin
 LOGIN_PASSWORD=your_secure_password
+# Optional. Unset means a random key is generated into session.key next to the database
+# SESSION_SECRET=
 DATABASE_NAME="reconya-dev"
 SQLITE_PATH="data/reconya-dev.db"
 

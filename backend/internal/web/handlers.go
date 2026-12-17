@@ -82,7 +82,7 @@ func NewWebHandler(
 	alertService *alert.AlertService,
 	portScanService *portscan.PortScanService,
 	config *config.Config,
-	sessionSecret string,
+	sessionSecret []byte,
 	templateFS fs.FS,
 	staticFS fs.FS,
 	version string,
@@ -115,7 +115,7 @@ func NewWebHandler(
 		log.Printf("Loaded template: %s", t.Name())
 	}
 
-	store := sessions.NewCookieStore([]byte(sessionSecret))
+	store := sessions.NewCookieStore(sessionSecret)
 	store.Options = &sessions.Options{
 		Path:     "/",
 		MaxAge:   86400 * 30, // 30 days

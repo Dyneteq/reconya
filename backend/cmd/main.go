@@ -337,7 +337,13 @@ func main() {
 
 	version := strings.TrimSpace(assets.Version)
 
-	sessionSecret := "your-secret-key-here-replace-in-production"
+	// Each install signs session cookies with its own key, kept beside the
+	// database (or SESSION_SECRET). See #146.
+	sessionKeyPath := filepath.Join(filepath.Dir(cfg.SQLitePath), "session.key")
+	sessionSecret, err := web.LoadSessionSecret(sessionKeyPath)
+	if err != nil {
+		log.Fatalf("Failed to load the session key: %v", err)
+	}
 	webHandler := web.NewWebHandler(deviceService, eventLogService, networkService, systemStatusService, scanManager, geolocationRepo, settingsService, nicService, alertService, portScanService, cfg, sessionSecret, templateFS, staticFS, version)
 	router := webHandler.SetupRoutes()
 	loggedRouter := middleware.LoggingMiddleware(router)
