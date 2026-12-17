@@ -1,6 +1,19 @@
-# reconYa
+# reconYa Web Edition (no longer developed)
 
-Network reconnaissance and asset discovery tool, built in Go.
+> **This is the original, self-hosted web version of reconYa.** It is no longer developed. The code and the existing releases stay available here under the same licence.
+>
+> **reconYa is now a desktop app.** It is a separate, commercial product with its own closed-source code, available first on macOS: [reconya.com](https://reconya.com/?ref=github) (14-day free trial, then a one-time purchase).
+
+| | Web Edition (this repository) | reconYa desktop app |
+|---|---|---|
+| Status | No longer developed | Actively developed |
+| Runs on | Linux and macOS, in a browser | macOS 13 or later; Windows and Linux will follow |
+| Price | Free for non-commercial use | 14-day trial, then €49.99 / $49.99 once |
+| Source code | In this repository | Closed source |
+| Get it | [Releases](https://github.com/Dyneteq/reconya/releases) | [reconya.com](https://reconya.com/?ref=github) |
+| Support | None planned | [info@dyneteq.com](mailto:info@dyneteq.com) |
+
+Everything below is about the Web Edition.
 
 reconYa discovers and monitors devices on your local network with real-time updates - for network administrators, security professionals, and home users.
 
@@ -185,25 +198,9 @@ make clean     # remove build artifacts
 rm -rf reconya # remove the directory
 ```
 
-## Support the project
-
-If you find reconYa useful, consider supporting its development:
-
-<p align="center">
-  <a href="https://github.com/sponsors/chrisvel"><img src="https://img.shields.io/badge/GitHub_Sponsors-Support-ea4aaa?logo=githubsponsors&logoColor=white&style=for-the-badge" alt="GitHub Sponsors"></a>
-  <a href="https://www.patreon.com/ChrisVeleris"><img src="https://img.shields.io/badge/Patreon-Support-F96854?logo=patreon&logoColor=white&style=for-the-badge" alt="Patreon"></a>
-  <a href="https://coff.ee/chrisveleris"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy Me a Coffee"></a>
-  <a href="https://www.paypal.com/donate/?hosted_button_id=QEQCKLXPB6XAE"><img src="https://img.shields.io/badge/PayPal-Donate-0070BA?logo=paypal&logoColor=white&style=for-the-badge" alt="PayPal"></a>
-</p>
-
-Your support helps keep reconYa free, open-source, and actively maintained.
-
 ## Contributing
 
-1. Fork the repository
-2. Create a feature branch
-3. Make changes and test
-4. Submit a pull request
+This edition is no longer developed, so new features and pull requests are not being accepted. You can fork it under the terms of the licence below.
 
 ## License
 
